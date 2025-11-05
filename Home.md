@@ -1,0 +1,2 @@
+Welcome to the A.T.L.A.S. Wiki — your guide to understanding, developing, and extending the Advanced Tej-Reddy Language & Analytical System.
+A.T.L.A.S. is a modular AI system built to analyze, summarize, and interact across multiple domains — web, documents, data, and logic.
